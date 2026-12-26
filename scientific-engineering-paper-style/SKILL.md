@@ -9,9 +9,19 @@ metadata:
 
 Use this skill to produce an original engineering research paper with a clear chain from physical problem to mathematical model, method, analysis, and measurable validation. Keep scientific claims, data, citations, and visual content grounded in the supplied evidence. Match the target journal instead of forcing one publisher template onto every paper.
 
+## Domain routing
+
+Route the request before drafting.
+
+- For control science and closely related engineering requests, including automatic control, nonlinear control, photovoltaic control, maximum-power-point tracking, robotics control, trajectory planning, converter control, system stability, and industrial measurement, read [references/liu-guangyu-summary.md](references/liu-guangyu-summary.md) and use its evidence-based summary as the style profile.
+- For requests outside those domains, do not apply the Liu Guangyu profile automatically. Tell the user that the field-specific reference is missing and ask them to provide representative papers, a target author's corpus, or a journal style guide. Continue with the generic engineering-paper guidance only when the user wants a provisional draft.
+- If a request mixes control science with another discipline, use the Liu Guangyu profile for the control-science portion and flag the other discipline for additional references.
+
+The Liu Guangyu profile guides organization, grammar, formal analysis, visual communication, and result discussion. It does not authorize copying sentences, inventing results, or overriding the target journal's requirements.
+
 ## Operating procedure
 
-1. Identify the research family. Choose nonlinear control, energy and photovoltaic systems, machine learning and monitoring, measurement and instrumentation, converter design, or robot and trajectory optimization. Use the family-specific outline in the style guide.
+1. Identify the research family and apply the domain routing rule above. Choose nonlinear control, energy and photovoltaic systems, machine learning and monitoring, measurement and instrumentation, converter design, or robot and trajectory optimization. Use the family-specific outline in the style guide.
 2. Define the engineering problem, the gap, the proposed mechanism, and the measurable evidence before drafting prose.
 3. Draft the abstract as four moves. Establish the context and gap, state the method, name the validation setting, and report concrete outcomes or the contribution.
 4. Draft the introduction as a funnel. Start with the application or system, summarize relevant method families, identify the unresolved issue, state the proposed method and contributions, and give a short section roadmap.
