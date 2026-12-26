@@ -1,6 +1,6 @@
-# Liu Guangyu style summary
+# Control-science style summary
 
-Use this reference for control-science and adjacent engineering papers. It summarizes recurring patterns observed in the project corpus. Treat it as a style profile rather than a template to copy.
+Use this reference for control science and adjacent engineering papers. It summarizes recurring patterns in the supplied control-science corpus. Treat it as a style profile rather than a template to copy.
 
 ## Core argument
 
@@ -43,4 +43,4 @@ For each result block, state the setup and baseline, define the metric, report t
 
 ## Boundary
 
-This reference is intended for control science and adjacent engineering fields. For another discipline, request field-specific papers or a journal style guide before applying author-specific conventions.
+This reference is intended for control science and adjacent engineering fields. For another discipline, request field-specific papers or a journal style guide before applying this profile.

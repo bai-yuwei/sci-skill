@@ -9,15 +9,16 @@ metadata:
 
 Use this skill to produce an original engineering research paper with a clear chain from physical problem to mathematical model, method, analysis, and measurable validation. Keep scientific claims, data, citations, and visual content grounded in the supplied evidence. Match the target journal instead of forcing one publisher template onto every paper.
 
-## Domain routing
+## Domain routing and privacy constraint
 
 Route the request before drafting.
 
-- For control science and closely related engineering requests, including automatic control, nonlinear control, photovoltaic control, maximum-power-point tracking, robotics control, trajectory planning, converter control, system stability, and industrial measurement, read [references/liu-guangyu-summary.md](references/liu-guangyu-summary.md) and use its evidence-based summary as the style profile.
-- For requests outside those domains, do not apply the Liu Guangyu profile automatically. Tell the user that the field-specific reference is missing and ask them to provide representative papers, a target author's corpus, or a journal style guide. Continue with the generic engineering-paper guidance only when the user wants a provisional draft.
-- If a request mixes control science with another discipline, use the Liu Guangyu profile for the control-science portion and flag the other discipline for additional references.
+- The skill and all of its references must contain no personal names, author names, or other identifying names. Use role descriptions and domain labels instead.
+- For control science and closely related engineering requests, including automatic control, nonlinear control, photovoltaic control, maximum-power-point tracking, robotics control, trajectory planning, converter control, system stability, and industrial measurement, read [references/control-science-style-summary.md](references/control-science-style-summary.md) and use its evidence-based summary as the style profile.
+- For requests outside those domains, do not apply the control-science profile automatically. Tell the user that the field-specific reference is missing and ask them to provide representative papers or a journal style guide. Continue with the generic engineering-paper guidance only when the user wants a provisional draft.
+- If a request mixes control science with another discipline, use the control-science profile for the control-science portion and flag the other discipline for additional references.
 
-The Liu Guangyu profile guides organization, grammar, formal analysis, visual communication, and result discussion. It does not authorize copying sentences, inventing results, or overriding the target journal's requirements.
+The control-science profile guides organization, grammar, formal analysis, visual communication, and result discussion. It does not authorize copying sentences, inventing results, or overriding the target journal's requirements.
 
 ## Operating procedure
 
